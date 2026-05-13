@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 code from branch1
+=======
+code from branch 2
+>>>>>>> branch2
